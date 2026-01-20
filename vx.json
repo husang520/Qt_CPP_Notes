@@ -13,8 +13,11 @@
         }
     ],
     "folders": [
+        {
+            "name": "QtCPPSyntax"
+        }
     ],
-    "id": "4",
+    "id": "15",
     "modified_time": "2026-01-20T08:04:44Z",
     "signature": "15604718976824719132",
     "version": 3
