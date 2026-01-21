@@ -19,3 +19,6 @@
 void draw() override;
 ``` 
 已经隐含是 virtual 了。 只要你打算重写基类的虚函数，就一律加 override。
+
+
+
