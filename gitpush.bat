@@ -1,7 +1,7 @@
 @echo off
 cd D:\unicomp\Qt_CPP_Notes
-git status
+set commit_message=Auto commit %DATE% %TIME%
 git add .
-git commit -m "Auto commit"
+git commit -m "%commit_message%"
 git push
 pause
